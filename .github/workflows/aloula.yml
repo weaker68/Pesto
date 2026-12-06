@@ -19,5 +19,5 @@ jobs:
         run: |
           git config user.name "aloula-bot"
           git config user.email "aloula-bot@users.noreply.github.com"
-          git add aloula.m3u8
+          git add -A -- "*.m3u8" telemaroc.m3u
           git diff --cached --quiet || (git commit -m "update aloula token" && git push)
