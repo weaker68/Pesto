@@ -25,8 +25,6 @@ cat > aloula.m3u8.tmp <<PLAYLIST
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=1586553,RESOLUTION=854x480,FRAME-RATE=25,CODECS="avc1.77.30,mp4a.40.2"
 ${BASE}/corp/${ID}_480p/chunks_dvr.m3u8?${q}
-#EXT-X-STREAM-INF:BANDWIDTH=721382,RESOLUTION=640x360,FRAME-RATE=25,CODECS="avc1.77.30,mp4a.40.2"
-${BASE}/corp/${ID}_360p/chunks_dvr.m3u8?${q}
 PLAYLIST
 mv aloula.m3u8.tmp aloula.m3u8
 echo "OK: aloula.m3u8 mis a jour (${q##*expires=})"
